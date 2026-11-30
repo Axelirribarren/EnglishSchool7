@@ -1,0 +1,3 @@
+logo.png es un logo PROVISORIO recortado del programa escaneado.
+Reemplazalo por el logo original (PNG con fondo transparente) con el mismo nombre: logo.png
+Después corré "npm run docs" y "npm run pdf" para que salga en los Word y PDF.

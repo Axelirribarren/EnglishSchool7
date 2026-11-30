@@ -1,0 +1,17 @@
+{
+  "name": "english-school-7",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aula virtual de Inglés 1.er año — ESN7 Carlos Lorenzo Vergara (PWA estática)",
+  "scripts": {
+    "dev": "npx serve public -l 3000",
+    "check": "node scripts/validar-contenidos.mjs",
+    "docs": "node scripts/generar-docs.mjs",
+    "pdf": "node scripts/convertir-pdf.mjs",
+    "build": "echo \"Sitio estatico: no requiere build. Se publica la carpeta public/\""
+  },
+  "devDependencies": {
+    "docx": "^9.5.0"
+  }
+}
